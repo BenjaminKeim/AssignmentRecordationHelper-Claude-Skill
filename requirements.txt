@@ -1,0 +1,15 @@
+# Assignment Recordation Helper — Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt --break-system-packages
+#
+# Required: PDF text extraction and ADS (XFA) parsing
+pdfplumber>=0.10
+PyPDF2>=3.0
+
+# Required for rendering signature-page images (handwritten / scanned dates).
+# pypdfium2 is preferred — it bundles its own PDFium and needs no system poppler.
+pypdfium2>=4.0
+
+# Pillow is pulled in by pypdfium2's .to_pil(); listed explicitly for clarity.
+Pillow>=10.0
